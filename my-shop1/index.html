@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Shop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>My Shop</h1>
+    <p class="sub">Simple. Clean. Secure checkout.</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2 id="productName"></h2>
+      <p class="price" id="productPrice"></p>
+      <p id="productDesc"></p>
+
+      <button class="btn" id="buyBtn">Buy Now</button>
+
+      <p class="tiny">
+        Payments handled securely by Stripe.
+      </p>
+    </section>
+  </main>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
